@@ -1,4 +1,4 @@
-[Advanced_Embedded_Linux_Development.pdf](https://github.com/user-attachments/files/35950665/EmbLinux_Certificate.pdf)
+# Certificate: [Advanced_Embedded_Linux_Development.pdf](https://github.com/user-attachments/files/35950665/EmbLinux_Certificate.pdf)
 
 # Edge-AI Pet Classifier
 created by JavierFo
