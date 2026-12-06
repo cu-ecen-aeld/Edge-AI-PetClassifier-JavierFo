@@ -1,3 +1,5 @@
+[EmbLinux_Certificate.pdf](https://github.com/user-attachments/files/35950665/EmbLinux_Certificate.pdf)
+
 # Edge-AI Pet Classifier
 created by JavierFo
 
